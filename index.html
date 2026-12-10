@@ -857,7 +857,6 @@ function acceptBooking(id) {
     alert('Please enter a valid 4-digit PIN');
     return;
   }
-  // Create customer
   const newCust = {
     id: Date.now(),
     name: b.name,
@@ -901,7 +900,6 @@ function attachEvents() {
   }, 50);
 }
 
-// Init
 render();
 </script>
 </body>
